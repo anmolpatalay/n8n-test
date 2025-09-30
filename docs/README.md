@@ -1,1 +1,1 @@
-hehe200000
+Amitabh Bachchan is an iconic Indian actor, film producer, and television host, often referred to as the "Shahenshah of Bollywood," who has had a profound impact on Indian cinema since the 1970s.
